@@ -1,5 +1,5 @@
 import os
-# from tkinter import font
+from tkinter import font
 
 if not os.path.exists('To_Do_List.txt'): #checks if the path exists
     with open('To_Do_List.txt', 'w') as file:
