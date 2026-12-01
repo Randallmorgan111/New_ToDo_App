@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c039ce1e-09e5-4704-bd94-484b13be5fe1" name="Changes" comment="updated requirements.txt">
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/web.py" beforeDir="false" afterPath="$PROJECT_DIR$/web.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,6 +53,7 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
     "to.speed.mode.migration.done": "true"
   }
 }]]></component>
@@ -100,7 +101,31 @@
       <option name="project" value="LOCAL" />
       <updated>1796089803799</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="delete main.py">
+      <option name="closed" value="true" />
+      <created>1796090400725</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796090400725</updated>
+    </task>
+    <task id="LOCAL-00005" summary="updated requirements.txt">
+      <option name="closed" value="true" />
+      <created>1796090615553</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796090615553</updated>
+    </task>
+    <task id="LOCAL-00006" summary="updated requirements.txt">
+      <option name="closed" value="true" />
+      <created>1796091301587</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796091301587</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -108,6 +133,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial Release" />
+    <MESSAGE value="delete main.py" />
     <MESSAGE value="updated requirements.txt" />
     <option name="LAST_COMMIT_MESSAGE" value="updated requirements.txt" />
   </component>
