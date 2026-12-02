@@ -8,6 +8,8 @@ import streamlit as st
 import Functions
 todos = Functions.read_todos()
 
+st.set_page_config(page_title="Randy's To_Do List", layout="wide", page_icon='🤣')
+
 def add_todo():
     local_todo = st.session_state['todo_input']
     todos.append(local_todo + '\n')
@@ -26,7 +28,7 @@ def edit_todo():
 
 st.title('To Do List')
 st.subheader('Create your ToDo list')
-st.write('Start Creating')
+st.write('<b>Start Creating<b>', '&copy;', unsafe_allow_html=True)
 for index, todo in enumerate(todos):
     checkbox = st.checkbox(todo, key = todo)
     if checkbox:

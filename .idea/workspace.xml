@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c039ce1e-09e5-4704-bd94-484b13be5fe1" name="Changes" comment="updated requirements.txt">
+    <list default="true" id="c039ce1e-09e5-4704-bd94-484b13be5fe1" name="Changes" comment="updated web.py">
       <change beforePath="$PROJECT_DIR$/web.py" beforeDir="false" afterPath="$PROJECT_DIR$/web.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -39,6 +39,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.web.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -133,7 +134,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796092283769</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="updated web.py">
+      <option name="closed" value="true" />
+      <created>1796092716275</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796092716275</updated>
+    </task>
+    <task id="LOCAL-00009" summary="updated web.py">
+      <option name="closed" value="true" />
+      <created>1796092797839</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796092797839</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -143,6 +160,7 @@
     <MESSAGE value="Initial Release" />
     <MESSAGE value="delete main.py" />
     <MESSAGE value="updated requirements.txt" />
-    <option name="LAST_COMMIT_MESSAGE" value="updated requirements.txt" />
+    <MESSAGE value="updated web.py" />
+    <option name="LAST_COMMIT_MESSAGE" value="updated web.py" />
   </component>
 </project>
